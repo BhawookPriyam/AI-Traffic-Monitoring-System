@@ -1,0 +1,11 @@
+streamlit
+ultralytics
+opencv-python
+easyocr
+torch
+torchvision
+numpy
+pandas
+Pillow
+matplotlib
+ImageIO
