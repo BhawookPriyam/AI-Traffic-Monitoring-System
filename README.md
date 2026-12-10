@@ -116,7 +116,7 @@ Make sure the following are installed on your system:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/AI-Traffic-Monitoring-System.git
+git clone https://github.com/BhawookPriyam/AI-Traffic-Monitoring-System.git
 ```
 
 Navigate to the project directory:
